@@ -25,6 +25,8 @@
 	"copy_transform": "Copy Transform",
 	"copied": "Copied the transform to the clipboard",
 	"limit_reached": "Limit reached",
+	"orbit_camera": "Move camera",
+	"orbit_zoom": "Zoom",
 	"cursor_description": "Toggle the gizmo cursor",
 	"toggle_snap_description": "Toggle position and rotation snapping",
 	"copy_description": "Copy the entity transform to the clipboard"

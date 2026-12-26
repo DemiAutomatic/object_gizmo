@@ -61,6 +61,7 @@
 ---@field orbit? GizmoOrbit
 ---@field axes? GizmoAxes GTA axes. `z = false` hides the vertical handle.
 ---@field onChange? fun(result: GizmoResult)
+---@field sync? fun(entity: number): boolean Called each frame while the player is not dragging. Return true after moving `entity` so the gizmo follows it.
 
 ---@class GizmoResult
 ---@field handle number

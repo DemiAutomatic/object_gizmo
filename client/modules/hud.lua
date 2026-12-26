@@ -77,6 +77,9 @@ local function fullText(state)
 	if state.camera == 'gameplay' then
 		local cursorLabel = state.cursor and locale('disable_cursor') or locale('enable_cursor')
 		lines[#lines + 1] = controlLine(keys.cursor, cursorLabel)
+	elseif state.camera == 'orbit' then
+		lines[#lines + 1] = controlLine('DRAG', locale('orbit_camera'))
+		lines[#lines + 1] = controlLine('SCROLL', locale('orbit_zoom'))
 	end
 
 	if state.copy then
@@ -151,6 +154,17 @@ local function buildPrompts(state)
 			id = 'cursor',
 			keybind = 'gizmoCursor',
 			label = state.cursor and locale('disable_cursor') or locale('enable_cursor'),
+		}
+	elseif state.camera == 'orbit' then
+		list[#list + 1] = {
+			id = 'orbit',
+			key = 'mouse',
+			label = locale('orbit_camera'),
+		}
+		list[#list + 1] = {
+			id = 'zoom',
+			key = 'scroll',
+			label = locale('orbit_zoom'),
 		}
 	end
 

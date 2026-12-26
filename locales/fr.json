@@ -25,6 +25,8 @@
 	"copy_transform": "Copier la transformation",
 	"copied": "Transformation copiée dans le presse-papiers",
 	"limit_reached": "Limite atteinte",
+	"orbit_camera": "Déplacer la caméra",
+	"orbit_zoom": "Zoom",
 	"cursor_description": "Basculer le curseur du gizmo",
 	"toggle_snap_description": "Basculer l'aimantation de la position et de la rotation",
 	"copy_description": "Copier la transformation de l'entité dans le presse-papiers"

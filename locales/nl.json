@@ -25,6 +25,8 @@
 	"copy_transform": "Transformatie kopiëren",
 	"copied": "Transformatie naar klembord gekopieerd",
 	"limit_reached": "Limiet bereikt",
+	"orbit_camera": "Camera verplaatsen",
+	"orbit_zoom": "Zoomen",
 	"cursor_description": "Gizmo-cursor wisselen",
 	"toggle_snap_description": "Positie- en rotatiesnap wisselen",
 	"copy_description": "Entiteitstransformatie naar het klembord kopiëren"

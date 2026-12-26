@@ -25,6 +25,8 @@
 	"copy_transform": "Dönüşümü kopyala",
 	"copied": "Dönüşüm panoya kopyalandı",
 	"limit_reached": "Sınıra ulaşıldı",
+	"orbit_camera": "Kamerayı taşı",
+	"orbit_zoom": "Yakınlaştır",
 	"cursor_description": "Gizmo imlecini değiştir",
 	"toggle_snap_description": "Konum ve dönüş yapıştırmasını değiştir",
 	"copy_description": "Varlık dönüşümünü panoya kopyala"

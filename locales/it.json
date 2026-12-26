@@ -25,6 +25,8 @@
 	"copy_transform": "Copia trasformazione",
 	"copied": "Trasformazione copiata negli appunti",
 	"limit_reached": "Limite raggiunto",
+	"orbit_camera": "Muovi la camera",
+	"orbit_zoom": "Zoom",
 	"cursor_description": "Attiva o disattiva il cursore del gizmo",
 	"toggle_snap_description": "Attiva o disattiva lo snap di posizione e rotazione",
 	"copy_description": "Copia la trasformazione dell'entità negli appunti"

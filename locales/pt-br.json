@@ -25,6 +25,8 @@
 	"copy_transform": "Copiar transformação",
 	"copied": "Transformação copiada para a área de transferência",
 	"limit_reached": "Limite atingido",
+	"orbit_camera": "Mover câmera",
+	"orbit_zoom": "Zoom",
 	"cursor_description": "Alternar o cursor do gizmo",
 	"toggle_snap_description": "Alternar o encaixe de posição e rotação",
 	"copy_description": "Copiar a transformação da entidade para a área de transferência"

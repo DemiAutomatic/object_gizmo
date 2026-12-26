@@ -25,6 +25,8 @@
 	"copy_transform": "Kopírovat transformaci",
 	"copied": "Transformace zkopírována do schránky",
 	"limit_reached": "Dosažen limit",
+	"orbit_camera": "Posunout kameru",
+	"orbit_zoom": "Zoom",
 	"cursor_description": "Přepnout kurzor gizma",
 	"toggle_snap_description": "Přepnout přichycení pozice a rotace",
 	"copy_description": "Zkopírovat transformaci entity do schránky"

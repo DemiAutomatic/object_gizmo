@@ -25,6 +25,8 @@
 	"copy_transform": "Kopiuj transformację",
 	"copied": "Skopiowano transformację do schowka",
 	"limit_reached": "Osiągnięto limit",
+	"orbit_camera": "Porusz kamerą",
+	"orbit_zoom": "Zoom",
 	"cursor_description": "Przełącz kursor gizma",
 	"toggle_snap_description": "Przełącz przyciąganie pozycji i obrotu",
 	"copy_description": "Kopiuj transformację obiektu do schowka"

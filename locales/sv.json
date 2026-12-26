@@ -25,6 +25,8 @@
 	"copy_transform": "Kopiera transform",
 	"copied": "Transformen kopierades till urklipp",
 	"limit_reached": "Gräns nådd",
+	"orbit_camera": "Flytta kameran",
+	"orbit_zoom": "Zooma",
 	"cursor_description": "Växla gizmo-pekaren",
 	"toggle_snap_description": "Växla snäpp för position och rotation",
 	"copy_description": "Kopiera entitetens transform till urklipp"

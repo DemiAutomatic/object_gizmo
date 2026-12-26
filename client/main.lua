@@ -162,12 +162,18 @@ local function once(name)
 	return true
 end
 
+local function bindingKey(bind)
+	local key = bind.currentKey
+	if key == '1015' then return 'lmenu' end
+	return key
+end
+
 ---@param bind CKeybind | nil
 ---@param fallback string
 ---@return string
 local function keyLabel(bind, fallback)
 	if not bind then return fallback end
-	local current = bind.currentKey
+	local current = bindingKey(bind)
 	if not current or current == '' or current:match('^%d+$') then return fallback end
 	return current:upper()
 end
@@ -177,7 +183,7 @@ end
 ---@return boolean
 local function bindMatches(bind, code)
 	if not bind or not code then return false end
-	local current = bind.currentKey
+	local current = bindingKey(bind)
 	if not current or current == '' then return false end
 	current = current:lower()
 
@@ -903,6 +909,7 @@ local function useGizmo(entity, options)
 		orbit = orbit,
 		axes = options.axes or { x = true, y = true, z = true },
 		onChange = options.onChange,
+		sync = type(options.sync) == 'function' and options.sync or nil,
 		scale = readScale(entity),
 		snapshot = {
 			coords = GetEntityCoords(entity),
@@ -999,6 +1006,13 @@ local function useGizmo(entity, options)
 			end
 
 			disableFrameControls()
+
+			if session.sync and not session.dragging then
+				local synced, follow = pcall(session.sync, entity)
+				if synced and follow and session and session.open then
+					pushEntity()
+				end
+			end
 
 			if session.camera == 'orbit' and session.cam then
 				updateOrbit(entity)

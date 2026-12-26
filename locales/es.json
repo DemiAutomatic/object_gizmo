@@ -25,6 +25,8 @@
 	"copy_transform": "Copiar transformación",
 	"copied": "Transformación copiada al portapapeles",
 	"limit_reached": "Límite alcanzado",
+	"orbit_camera": "Mover cámara",
+	"orbit_zoom": "Zoom",
 	"cursor_description": "Alternar el cursor del gizmo",
 	"toggle_snap_description": "Alternar el ajuste de posición y rotación",
 	"copy_description": "Copiar la transformación de la entidad al portapapeles"

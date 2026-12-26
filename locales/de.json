@@ -25,6 +25,8 @@
 	"copy_transform": "Transform kopieren",
 	"copied": "Transform in die Zwischenablage kopiert",
 	"limit_reached": "Limit erreicht",
+	"orbit_camera": "Kamera bewegen",
+	"orbit_zoom": "Zoomen",
 	"cursor_description": "Gizmo-Cursor umschalten",
 	"toggle_snap_description": "Positions- und Rotations-Einrasten umschalten",
 	"copy_description": "Entitäts-Transform in die Zwischenablage kopieren"
